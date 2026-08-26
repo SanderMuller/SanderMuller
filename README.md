@@ -1,4 +1,4 @@
-I'm Sander, a PHP & Laravel developer at [Blinqx](https://blinqx.ai/en) and CTO at [hihaho](https://hihaho.com), building interactive video.
+I'm Sander, a PHP & Laravel developer and CTO at [hihaho](https://hihaho.com), building interactive video, and developer at [Blinqx](https://blinqx.ai/en) 
 
 ## Open source contributions
 
