@@ -2,7 +2,7 @@ I'm Sander, a PHP & Laravel developer and CTO at [hihaho](https://hihaho.com), b
 
 ## Open source contributions
 
-[![open source PRs merged](https://img.shields.io/github/issues-search?query=is%3Apr%20is%3Amerged%20is%3Apublic%20author%3ASanderMuller%20-user%3ASanderMuller%20-org%3ASoftRules&label=open%20source%20PRs%20merged&color=22c55e&style=flat&logo=github)](https://github.com/pulls?q=is%3Apr+is%3Amerged+is%3Apublic+author%3ASanderMuller+-user%3ASanderMuller+-org%3ASoftRules)
+[![open source PRs merged](https://img.shields.io/github/issues-search?query=is%3Apr%20is%3Amerged%20is%3Apublic%20author%3ASanderMuller%20-user%3ASanderMuller%20-user%3ASoftRules&label=open%20source%20PRs%20merged&color=22c55e&style=flat&logo=github)](https://github.com/pulls?q=is%3Apr+is%3Amerged+is%3Apublic+author%3ASanderMuller+-user%3ASanderMuller+-user%3ASoftRules)
 
 [![laravel](https://img.shields.io/github/issues-search?query=org%3Alaravel%20is%3Apr%20is%3Amerged%20author%3ASanderMuller&label=laravel%20PRs%20merged&color=f53003&style=flat&logo=github)](https://github.com/pulls?q=is%3Apr+is%3Amerged+org%3Alaravel+author%3ASanderMuller)
 [![phpstan](https://img.shields.io/github/issues-search?query=org%3Aphpstan%20is%3Apr%20is%3Amerged%20author%3ASanderMuller&label=phpstan%20PRs%20merged&color=2b2b2b&style=flat&logo=github)](https://github.com/pulls?q=is%3Apr+is%3Amerged+org%3Aphpstan+author%3ASanderMuller)
