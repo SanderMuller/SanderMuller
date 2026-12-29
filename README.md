@@ -1,4 +1,6 @@
-I'm Sander, a PHP & Laravel developer and CTO at [hihaho](https://hihaho.com), building interactive video, and developer at [Blinqx](https://blinqx.ai/en) 
+I'm Sander, a freelance Laravel developer at [Scode](https://www.scode.nl) and CTO at [hihaho](https://hihaho.com). I'm also lead developer of My TP, now part of [Blinqx](https://blinqx.ai/en).
+
+I'm available for new projects: a new Laravel product, a major feature or a browser extension. [Tell me what you want to build](https://www.scode.nl/#contact).
 
 ## Open source contributions
 
